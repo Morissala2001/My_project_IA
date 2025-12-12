@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#1e3c72"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+# enableCORS = true    # ← RETIREZ ou mettez true
+enableXsrfProtection = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
